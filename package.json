@@ -1,0 +1,30 @@
+{
+  "name": "diskhawk",
+  "version": "1.0.0",
+  "description": "Find what is eating your disk space, from the terminal.",
+  "type": "module",
+  "bin": {
+    "diskhawk": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "linux",
+    "cli",
+    "disk",
+    "storage",
+    "sysadmin"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
